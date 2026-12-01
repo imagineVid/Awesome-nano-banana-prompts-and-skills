@@ -98,7 +98,7 @@
 |--------|-------|
 | 총 프롬프트 | **42** |
 | 추천 | **9** |
-| 마지막 업데이트 | **2026년 11월 30일 월요일 오후 8시 38분 28초 UTC** |
+| 마지막 업데이트 | **2026년 12월 1일 화요일 오후 1시 5분 58초 UTC** |
 
 </div>
 
@@ -2088,6 +2088,6 @@ GitHub Issues를 통한 고품질 프롬프트 제출을 환영합니다.
 **[프롬프트 제출](https://github.com/imaginevid-ai/Awesome-nano-banana-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[저장소에 Star](https://github.com/imaginevid-ai/Awesome-nano-banana-prompts-and-skills)**
 
-<sub>이 README는 자동 생성되었습니다. 마지막 업데이트: 2026-11-30T20:38:28.437Z</sub>
+<sub>이 README는 자동 생성되었습니다. 마지막 업데이트: 2026-12-01T13:05:58.093Z</sub>
 
 </div>
