@@ -98,7 +98,7 @@ Le variabili rendono riutilizzabile un prompt documentato senza riscrivere ogni 
 |--------|-------|
 | Prompt totali | **42** |
 | In evidenza | **9** |
-| Ultimo aggiornamento | **lunedì 14 dicembre 2026 alle ore 02:56:08 UTC** |
+| Ultimo aggiornamento | **lunedì 14 dicembre 2026 alle ore 20:13:12 UTC** |
 
 </div>
 
@@ -2088,6 +2088,6 @@ Distribuito con licenza [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/
 **[Invia prompt](https://github.com/imaginevid-ai/Awesome-nano-banana-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Aggiungi una Star al repository](https://github.com/imaginevid-ai/Awesome-nano-banana-prompts-and-skills)**
 
-<sub>README generato automaticamente. Ultimo aggiornamento: 2026-12-14T02:56:08.961Z</sub>
+<sub>README generato automaticamente. Ultimo aggiornamento: 2026-12-14T20:13:12.860Z</sub>
 
 </div>
