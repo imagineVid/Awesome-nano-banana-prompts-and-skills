@@ -98,7 +98,7 @@
 |--------|-------|
 | 提示词总数 | **42** |
 | 精选 | **9** |
-| 最后更新 | **2026年12月17日星期四 UTC 17:27:12** |
+| 最后更新 | **2026年12月17日星期四 UTC 23:15:50** |
 
 </div>
 
@@ -2088,6 +2088,6 @@ Create a photorealistic editorial portrait of one 20-year-old Japanese or Korean
 **[提交提示词](https://github.com/imaginevid-ai/Awesome-nano-banana-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[为仓库点 Star](https://github.com/imaginevid-ai/Awesome-nano-banana-prompts-and-skills)**
 
-<sub>本 README 自动生成。最后更新： 2026-12-17T17:27:12.140Z</sub>
+<sub>本 README 自动生成。最后更新： 2026-12-17T23:15:50.008Z</sub>
 
 </div>
