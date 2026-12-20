@@ -98,7 +98,7 @@
 |--------|-------|
 | إجمالي التعليمات | **42** |
 | مميز | **9** |
-| آخر تحديث | **السبت، ١٩ ديسمبر ٢٠٢٦ في ١٠:٣٩:٢١ م UTC** |
+| آخر تحديث | **الأحد، ٢٠ ديسمبر ٢٠٢٦ في ٢:٥٢:٢٠ ص UTC** |
 
 </div>
 
@@ -2088,6 +2088,6 @@ Create a photorealistic editorial portrait of one 20-year-old Japanese or Korean
 **[إرسال تعليمة](https://github.com/imaginevid-ai/Awesome-nano-banana-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[ضع نجمة للمستودع](https://github.com/imaginevid-ai/Awesome-nano-banana-prompts-and-skills)**
 
-<sub>تم توليد README هذا تلقائيا. آخر تحديث: 2026-12-19T22:39:21.098Z</sub>
+<sub>تم توليد README هذا تلقائيا. آخر تحديث: 2026-12-20T02:52:20.717Z</sub>
 
 </div>
