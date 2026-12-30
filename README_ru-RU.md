@@ -98,7 +98,7 @@
 |--------|-------|
 | Всего промптов | **42** |
 | Избранное | **9** |
-| Обновлено | **среда, 30 декабря 2026 г. в 01:00:46 UTC** |
+| Обновлено | **среда, 30 декабря 2026 г. в 11:26:27 UTC** |
 
 </div>
 
@@ -2088,6 +2088,6 @@ Create a photorealistic editorial portrait of one 20-year-old Japanese or Korean
 **[Отправить промпт](https://github.com/imaginevid-ai/Awesome-nano-banana-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Поставить Star](https://github.com/imaginevid-ai/Awesome-nano-banana-prompts-and-skills)**
 
-<sub>Этот README создан автоматически. Последнее обновление: 2026-12-30T01:00:46.972Z</sub>
+<sub>Этот README создан автоматически. Последнее обновление: 2026-12-30T11:26:27.678Z</sub>
 
 </div>
