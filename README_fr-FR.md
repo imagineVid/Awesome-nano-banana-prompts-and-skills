@@ -98,7 +98,7 @@ Les variables rendent un prompt sourcé réutilisable sans réécrire tout le br
 |--------|-------|
 | Total des prompts | **42** |
 | En vedette | **9** |
-| Dernière mise à jour | **vendredi 1 janvier 2027 à 01:01:06 UTC** |
+| Dernière mise à jour | **vendredi 1 janvier 2027 à 11:58:55 UTC** |
 
 </div>
 
@@ -2088,6 +2088,6 @@ Sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Soumettre un prompt](https://github.com/imaginevid-ai/Awesome-nano-banana-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Mettre une star au dépôt](https://github.com/imaginevid-ai/Awesome-nano-banana-prompts-and-skills)**
 
-<sub>Ce README est généré automatiquement. Dernière mise à jour : 2027-01-01T01:01:06.366Z</sub>
+<sub>Ce README est généré automatiquement. Dernière mise à jour : 2027-01-01T11:58:56.002Z</sub>
 
 </div>
