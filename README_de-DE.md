@@ -98,7 +98,7 @@ Variablen machen einen belegten Prompt wiederverwendbar, ohne jedes Briefing von
 |--------|-------|
 | Prompts gesamt | **42** |
 | Ausgewählt | **9** |
-| Zuletzt aktualisiert | **Freitag, 1. Januar 2027 um 11:58:55 UTC** |
+| Zuletzt aktualisiert | **Freitag, 1. Januar 2027 um 19:30:39 UTC** |
 
 </div>
 
@@ -2088,6 +2088,6 @@ Lizenziert unter [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 **[Prompt einreichen](https://github.com/imaginevid-ai/Awesome-nano-banana-prompts-and-skills/issues/new?template=submit-prompt.yml)** •
 **[Repository mit Star markieren](https://github.com/imaginevid-ai/Awesome-nano-banana-prompts-and-skills)**
 
-<sub>Dieses README wird automatisch generiert. Zuletzt aktualisiert: 2027-01-01T11:58:55.991Z</sub>
+<sub>Dieses README wird automatisch generiert. Zuletzt aktualisiert: 2027-01-01T19:30:39.214Z</sub>
 
 </div>
